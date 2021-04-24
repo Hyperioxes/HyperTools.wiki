@@ -13,7 +13,7 @@ Your tracker should now look like this
 ![](https://i.imgur.com/FUxDNJf.png)
 ![](https://i.imgur.com/LC0qqh6.png)
 
-Let's now add some conditions to it
+Add some conditions to it
 
 We'll make it so the tracker has different color based on amount of Stagger stacks applied
 
